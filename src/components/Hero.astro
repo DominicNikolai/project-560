@@ -604,10 +604,7 @@ void main(){
   col=mix(col,vec4(1.),rim*uRimLightIntensity);
   float br=1.+sin(nd*6.-uTime*2.)*.1*df;
   col.rgb*=br;
-  
-  // Replace hard cutoff with ultra-tight smoothstep to fix jagged edges
   float effectMask = 1.0 - smoothstep(rad - 0.001, rad + 0.001, dist);
-  
   gl_FragColor=mix(orig, mix(orig,col,uOverallIntensity), effectMask);
 }`;
 
