@@ -1,7 +1,6 @@
 @font-face {
-  font-family: "PPSupplyMono";
-  src: url("/assets/PPSupplyMono-Regular.ttf")
-    format("truetype");
+  font-family: 'PPSupplyMono';
+  src: url('/assets/PPSupplyMono-Regular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -19,8 +18,8 @@
   --color--background: rgb(60, 60, 60);
   --color--foreground: #c4d5bc;
   --color--accent: rgb(170, 170, 170);
-  --font-primary: "PPSupplyMono", "Courier New", monospace;
-  --font-secondary: "PPSupplyMono", "Courier New", monospace;
+  --font-primary: 'PPSupplyMono', 'Courier New', monospace;
+  --font-secondary: 'PPSupplyMono', 'Courier New', monospace;
   --margin: 32px;
   --gutter: 16px;
 }
@@ -51,14 +50,13 @@ body.loading-active {
 }
 
 body::before {
-  content: "";
+  content: '';
   position: fixed;
   top: -50%;
   left: -50%;
   width: 200%;
   height: 200%;
-  background: transparent url("/assets/noise.png") repeat
-    0 0;
+  background: transparent url('/assets/noise.png') repeat 0 0;
   background-size: 300px 300px;
   animation: noise-animation 0.3s steps(5) infinite;
   opacity: 0.9;
@@ -137,7 +135,7 @@ body::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url("/assets/poster.avif");
+  background-image: url('/assets/poster.avif');
   background-size: cover;
   background-position: center;
   z-index: 0;
@@ -270,7 +268,7 @@ body::before {
 }
 
 .nav-links a::after {
-  content: "";
+  content: '';
   position: absolute;
   top: 0;
   left: 0;
