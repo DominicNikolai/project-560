@@ -1,7 +1,6 @@
 ---
 import { baseUrl } from '@/utils/functions';
 ---
-
 <div class='error-message' id='errorMessage'></div>
 <div class='fallback-bg' id='fallbackBg'></div>
 
@@ -572,7 +571,6 @@ void main(){
   float rad=uRadius*uSize;
   vec4 orig=texture2D(tDiffuse,vUv);
   
-  // Calculate the effect for all pixels
   float nd=dist/rad;
   vec2 dir=normalize(a-c);
   float cl=uClearCenterSize*rad;
